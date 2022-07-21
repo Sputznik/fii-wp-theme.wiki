@@ -18,4 +18,17 @@
 
 >`[fii_read text="Your text" url="URL"]`
 
+**FII button** 
+
+>`[fii_button text="Your text" url="URL" style="dark" align="center"]`
+
+`Attributes with multiple values`
+1. style: default, dark [Default value is **_default_**]
+2. align: left, right, center [Default value is **_left_**]
+
+**`NOTE:`** Assign only one value to an attribute.
+
+****
+
+
 
