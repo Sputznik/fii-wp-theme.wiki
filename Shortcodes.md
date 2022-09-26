@@ -30,5 +30,13 @@
 
 ****
 
+**FII Popular Posts**
+
+>`[fii_popular_posts posts_per_page="7" style="list"]`
+
+**FII Trending Posts**
+
+>`[fii_trending_posts posts_per_page="7" style="list"]`
+ 
 
 
